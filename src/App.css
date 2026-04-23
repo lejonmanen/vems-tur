@@ -1,0 +1,24 @@
+:root {
+	--c1: #B8E6FE;
+}
+
+.app {
+	display: flex;
+	flex-direction: column;
+	min-height: 100svh;
+
+	background-color: var(--c1);
+
+	header {
+		padding: 0.4rem 1rem;
+		/* border-bottom: 2px solid #372AAC; */
+		box-shadow: 0 2px 2px #372AAC;
+		h1 {
+			margin: 0;
+		}
+	}
+	main {
+		flex-grow: 1;
+		padding: 0.4rem 1rem;
+	}
+}
